@@ -1,0 +1,10 @@
+bin/
+obj/
+dist/
+*.pt
+*.user
+*.suo
+.vs/
+__pycache__/
+*.pyc
+workshop/content/

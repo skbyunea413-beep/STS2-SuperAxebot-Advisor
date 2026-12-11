@@ -1,0 +1,21 @@
+{
+  "id": "SuperAxebotAdvisor",
+  "name": "AXEBOT AI",
+  "author": "nagis",
+  "description": "Bundled SpireNet RL AI model (v34697, 1.14B samples) and zero-config SpireAdvisor bridge enabling real-time recommendations and hands-free AutoPlay for Super Axebot.",
+  "version": "v0.2.0",
+  "has_pck": false,
+  "has_dll": true,
+  "min_game_version": "0.114.0",
+  "dependencies": [
+    {
+      "id": "SuperAxebot",
+      "min_version": "0.1.30"
+    },
+    {
+      "id": "SpireAdvisor",
+      "min_version": "1.8.0"
+    }
+  ],
+  "affects_gameplay": false
+}

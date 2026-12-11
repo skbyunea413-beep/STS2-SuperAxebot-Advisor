@@ -1,0 +1,18 @@
+{
+  "title": "AXEBOT AI",
+  "description": "[h1]AXEBOT AI[/h1]\n\nAdds full real-time AI recommendations and hands-free Auto-Play ([b]F10[/b]) for [url=https://steamcommunity.com/sharedfiles/filedetails/?id=3851812626]Super Axebot[/url] through [url=https://steamcommunity.com/sharedfiles/filedetails/?id=3845124339]SpireAdvisor[/url].\n\nSupports STS2 [b]v0.114.0[/b] and Public Beta [b]v0.115.0+[/b] (with SpireAdvisor v1.8.0 / v1.9.0+).\n\n[h1]Included AI Model[/h1]\n[list]\n[*][b]SUPERAXEBOT-4m-ema.pt (v34697)[/b] — Reinforcement Learning neural network trained on [b]1.14 billion samples[/b] (~1.14M full runs) on the SpireNet architecture.\n[*][b]Benchmark Performance (v0.1.31)[/b]: ~81% win rate at Ascension 0, ~36%–50% greedy win rate at Ascension 10.\n[*][b]Zero Manual Setup[/b] — Just subscribe and launch the game! The add-on automatically registers the bundled weights, merged vocabulary, and an in-memory SpireAdvisor inference bridge without modifying SpireAdvisor's files.\n[*][b]Vanilla-Safe[/b] — All 6 vanilla STS2 characters continue working normally with automatic model hot-swapping.\n[/list]\n\n[h1]Super Axebot Bridge Features[/h1]\n[list]\n[*][b]Campfire Arm Modification[/b] — Automatically picks and docks monster arm parts hands-free when Auto-Play (F10) is enabled; keeps the full custom Workshop UI during manual play and refreshes AI recommendations right after you close it.\n[*][b]Part Draw & Weapon Get Handling[/b] — Smoothly handles 3-card Part Draw rewards and waits cleanly for Boss Disc \"WEAPON GET!\" animations during Auto-Play.\n[/list]\n\n[h1]Required Mods[/h1]\n[list]\n[*][url=https://steamcommunity.com/sharedfiles/filedetails/?id=3845124339]SpireAdvisor — AI 决策顾问 & 自动打牌 (AI Advisor & Auto-Play)[/url]\n[*][url=https://steamcommunity.com/sharedfiles/filedetails/?id=3851812626]Super Axebot[/url] (and its dependency BaseLib)\n[/list]\n\n[h1]Source & Credits[/h1]\n[list]\n[*]Built on [b]SpireNet / SpireAdvisor[/b] by YuuLuo.\n[*]GitHub: https://github.com/skbyunea413-beep/STS2-SuperAxebot-Advisor\n[/list]\n",
+  "minBranch": null,
+  "maxBranch": null,
+  "visibility": "public",
+  "changeNote": "v0.2.0 - Initial Workshop & GitHub Release! Bundled Super Axebot RL model (v34697, 1.14B samples) with zero-config SpireAdvisor v1.8/v1.9+ in-memory inference shim and Campfire/PartDraw/WeaponGet AutoPlay bridge.",
+  "tags": [
+    "Characters",
+    "Gameplay",
+    "Localization"
+  ],
+  "dependencies": [
+    3845124339,
+    3851812626
+  ],
+  "updateLanguage": "english"
+}
