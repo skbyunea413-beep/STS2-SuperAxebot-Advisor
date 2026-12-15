@@ -4,12 +4,20 @@
 
 STS2 [b]v0.114.0[/b] および公開ベータ [b]v0.115.0+[/b]（SpireAdvisor v1.8.0 / v1.9.0+）に対応しています。
 
-[h1]同梱 AI モデル[/h1]
+[h1]同梱 AI モデル（v0.3.0 — 19M 大型モデルへ刷新！）[/h1]
 [list]
-[*][b]SUPERAXEBOT-4m-ema.pt (v34697)[/b] — SpireNet アーキテクチャで [b]11.4 億サンプル（約 114 万ラン）[/b]を強化学習した専用モデルを同梱。
-[*][b]実戦スコア（v0.1.31 基準）[/b]：アセンション 0 勝率 約 [b]81%[/b]、アセンション 10（A10）勝率 約 [b]36〜50%[/b]。
-[*][b]手動パッチ不要・サブスクライブ即動作[/b] — モデル・拡張語彙（vocab）・インメモリ推論ブリッジを自動適用。SpireAdvisor のファイルを書き換えないためアップデートにも安全です。
+[*][b]SUPERAXEBOT-19m-v24119-ema.pt[/b] — 従来の 4M モデルから 4.75 倍規模の [b]19M パラメータ SpireNet Transformer[/b] へ刷新！[b]スーパーアックスボット v0.1.45[/b]（バリアダメージ吸収化、太初の溶鉱炉の全 22 パーツ適用、合体プロトコルリワーク、圧縮アームのターン 1 回制限など最新バランス完全対応）で [b]7.93 億サンプル[/b]を強化学習しました。
+[*][b]実戦スコア（v0.1.45 基準）[/b]：アセンション 0 勝率 約 [b]89.4%[/b]、アセンション 10（A10）200 戦 Greedy EMA 実測勝率 [b]56.5%[/b]（113/200 勝、平均 44.6 階 — v0.2.0 の 4M モデル比 [b]+20.5%p[/b] 大幅向上！）。
+[*][b]手動パッチ不要＆自動アップグレード[/b] — 更新後に起動するだけで新 19M モデルが同期され、旧 v0.2.0 の 4M モデルも自動で整理されます。SpireAdvisor 本体のファイルは一切変更しません。
 [*][b]バニラ全 6 キャラと共存[/b] — 既存のバニラモデルとゲーム内で自動ホットスワップされます。
+[/list]
+
+[h1]v0.3.0 主な更新内容[/h1]
+[list]
+[*]同梱モデルを 4M（v34697）から [b]19M（v24119・7.93 億サンプル・v0.1.45 完全対応）[/b]へ大型アップグレード。
+[*]A10 200 戦 Greedy 勝率が 36.0%（38.3 階）から [b]56.5%（44.6 階）[/b]へ大幅上昇。
+[*]起動時に旧 [b]SUPERAXEBOT-4m-ema.pt[/b] を自動クリーンアップする処理を追加。
+[*]GitHub にて v0.1.45 / 19M AI 版の 4 種ティア表（カード・アームパーツ・レリック・ボスディスク）を公開。
 [/list]
 
 [h1]専用ブリッジ機能[/h1]
@@ -21,11 +29,11 @@ STS2 [b]v0.114.0[/b] および公開ベータ [b]v0.115.0+[/b]（SpireAdvisor v1
 [h1]必須 MOD[/h1]
 [list]
 [*][url=https://steamcommunity.com/sharedfiles/filedetails/?id=3845124339]SpireAdvisor — AI 决策顾问 & 自动打牌 (AI Advisor & Auto-Play)[/url]
-[*][url=https://steamcommunity.com/sharedfiles/filedetails/?id=3851812626]スーパーアックスボット (Super Axebot)[/url]（および前提 MOD BaseLib）
+[*][url=https://steamcommunity.com/sharedfiles/filedetails/?id=3851812626]スーパーアックスボット (Super Axebot)[/url]（v0.1.45+ 推奨、および前提 MOD BaseLib）
 [/list]
 
-[h1]クレジット・GitHub[/h1]
+[h1]ティア表・クレジット[/h1]
 [list]
+[*]最新 A10 AI ティア表・ソースコード：https://github.com/skbyunea413-beep/STS2-SuperAxebot-Advisor
 [*]YuuLuo 氏の [b]SpireNet / SpireAdvisor[/b] をベースに制作しています。
-[*]GitHub: https://github.com/skbyunea413-beep/STS2-SuperAxebot-Advisor
 [/list]

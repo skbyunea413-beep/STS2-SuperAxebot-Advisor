@@ -4,25 +4,25 @@
       "language": "english",
       "title": "AXEBOT AI",
       "descriptionFile": "workshop_description_en.md",
-      "changeNote": "v0.2.0 - Initial Workshop & GitHub Release! Bundled Super Axebot RL model (v34697, 1.14B samples) with zero-config SpireAdvisor v1.8/v1.9+ in-memory inference shim and Campfire/PartDraw/WeaponGet AutoPlay bridge."
+      "changeNote": "v0.3.0 - Major 19M AI Upgrade! Bundled SUPERAXEBOT-19m-v24119-ema.pt (793M samples, Super Axebot v0.1.45): A10 200-game Greedy EMA win rate surged from 36.0% to 56.5% (44.6F, +20.5%p) & A0 ~89.4%. Auto-cleans legacy 4M weights on upgrade + refreshed 4-category A10 Tier Lists."
     },
     {
       "language": "koreana",
       "title": "AXEBOT AI",
       "descriptionFile": "workshop_description_ko.md",
-      "changeNote": "v0.2.0 - 최초 배포! 11.4억 샘플 학습 슈퍼 잘라봇 전용 AI 모델(v34697) 내장, SpireAdvisor v1.8/v1.9+ 무설정 인메모리 브리지 및 휴식처 개조·부품 획득·무기 획득 자동 플레이 완벽 지원."
+      "changeNote": "v0.3.0 - 19M 대형 AI 모델 업그레이드! 슈퍼 잘라봇 v0.1.45 대응 SUPERAXEBOT-19m-v24119-ema.pt(7.93억 샘플) 탑재: A10 200판 Greedy 실전 승률 36.0% → 56.5%(평균 44.6층, +20.5%p), A0 약 89.4%! 구버전 4M 모델 자동 정리 및 v0.1.45 최신 4종 티어표 공개."
     },
     {
       "language": "schinese",
       "title": "AXEBOT AI",
       "descriptionFile": "workshop_description_zhs.md",
-      "changeNote": "v0.2.0 - 首次发布！内置 11.4 亿样本训练的超级巨斧机器人专属 AI 模型（v34697），支持 SpireAdvisor v1.8/v1.9+ 零配置内存桥接与营火改造/部件抽取/Boss 光盘自动打牌。"
+      "changeNote": "v0.3.0 - 19M 大模型全面升级！内置适配超级巨斧机器人 v0.1.45 的 SUPERAXEBOT-19m-v24119-ema.pt（7.93 亿样本）：A10 200 局贪心胜率由 36.0% 跃升至 56.5%（平均 44.6 层，+20.5%p），A0 约 89.4%！启动自动清理旧版 4M 权重并更新四大梯度榜。"
     },
     {
       "language": "japanese",
       "title": "AXEBOT AI",
       "descriptionFile": "workshop_description_jpn.md",
-      "changeNote": "v0.2.0 - 初回リリース！11.4億サンプル学習済みスーパーアックスボット専用 AI モデル（v34697）同梱、SpireAdvisor v1.8/v1.9+ 設定不要ブリッジおよび休憩所改造・パーツ抽選・武器獲得オートプレイ完全対応。"
+      "changeNote": "v0.3.0 - 19M 大型 AI モデルへ刷新！スーパーアックスボット v0.1.45 対応 SUPERAXEBOT-19m-v24119-ema.pt（7.93 億サンプル）同梱：A10 200 戦 Greedy 勝率が 36.0% → 56.5%（平均 44.6 階、+20.5%p）、A0 約 89.4% へ大幅強化！旧 4M モデル自動整理＋最新 4 種ティア表公開。"
     }
   ]
 }

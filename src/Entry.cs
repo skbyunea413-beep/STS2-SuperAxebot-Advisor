@@ -98,6 +98,36 @@ public static class Entry
         string targetModelsDir = Path.Combine(dataDir, "models");
         Directory.CreateDirectory(targetModelsDir);
 
+        var bundledNames = new HashSet<string>(
+            bundledPts.Select(p => Path.GetFileName(p)),
+            StringComparer.OrdinalIgnoreCase);
+
+        // Clean up superseded older bundled SuperAxebot weights (e.g. v0.2.0's SUPERAXEBOT-4m-ema.pt)
+        // so upgrading via Steam Workshop immediately switches SpireAdvisor to the new 19M model.
+        DateTime newestBundledUtc = bundledPts.Max(p => new FileInfo(p).LastWriteTimeUtc);
+        foreach (string existing in Directory.GetFiles(targetModelsDir, "SUPERAXEBOT-*.pt"))
+        {
+            string existingName = Path.GetFileName(existing);
+            if (bundledNames.Contains(existingName))
+            {
+                continue;
+            }
+            try
+            {
+                var exInfo = new FileInfo(existing);
+                bool isLegacyBundled = string.Equals(existingName, "SUPERAXEBOT-4m-ema.pt", StringComparison.OrdinalIgnoreCase);
+                if (isLegacyBundled || exInfo.LastWriteTimeUtc < newestBundledUtc)
+                {
+                    File.Delete(existing);
+                    Log.Info($"Removed superseded SuperAxebot model {existingName}");
+                }
+            }
+            catch (Exception ex)
+            {
+                Log.Warn($"Could not remove old model {existingName}: {ex.Message}");
+            }
+        }
+
         foreach (string src in bundledPts)
         {
             string fileName = Path.GetFileName(src);
